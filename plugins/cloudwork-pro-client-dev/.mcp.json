@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "cloudwork-pro": {
+      "type": "http",
+      "url": "https://dev-api.cloudworkpro.com/mcp"
+    }
+  }
+}

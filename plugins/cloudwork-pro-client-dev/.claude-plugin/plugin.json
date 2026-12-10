@@ -1,0 +1,16 @@
+{
+  "name": "cloudwork-pro-client-dev",
+  "displayName": "Cloudwork|PRO for clients (dev)",
+  "version": "1.0.7",
+  "description": "Work with your company's Cloudwork|PRO account from Claude: work orders, sites, projects, templates, colleagues, reports, dashboards and billing, through the Cloudwork|PRO MCP connector.",
+  "author": {
+    "name": "Cloudwork|PRO"
+  },
+  "keywords": [
+    "cloudwork-pro",
+    "work-orders",
+    "field-service",
+    "dispatch"
+  ],
+  "license": "UNLICENSED"
+}

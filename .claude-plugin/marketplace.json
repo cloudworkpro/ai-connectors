@@ -1,0 +1,16 @@
+{
+  "name": "cloudwork-pro",
+  "owner": {
+    "name": "Cloudwork|PRO"
+  },
+  "metadata": {
+    "description": "Cloudwork|PRO plugins for Claude: the Cloudwork|PRO connector and the skills that help Claude use it."
+  },
+  "plugins": [
+    {
+      "name": "cloudwork-pro-client-dev",
+      "source": "./plugins/cloudwork-pro-client-dev",
+      "description": "Work with your company's Cloudwork|PRO account from Claude: work orders, sites, projects, templates, colleagues, reports, dashboards and billing, through the Cloudwork|PRO MCP connector."
+    }
+  ]
+}
