@@ -13,6 +13,7 @@ Claude use it well.
 |---|---|
 | `cloudwork-pro-client` | Your Cloudwork|PRO account |
 | `cloudwork-pro-client-dev` | Cloudwork|PRO's development environment, for testing only |
+| `cloudwork-pro-client-staging` | Cloudwork|PRO's staging environment, for testing only |
 
 **claude.ai (Team and Enterprise).** An organization owner opens the plugins page, chooses Add, enters
 `https://github.com/cloudworkpro/ai-connectors`, and sets who gets the plugin. Each person then connects the
