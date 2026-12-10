@@ -16,6 +16,11 @@
       "name": "cloudwork-pro-client-dev",
       "source": "./plugins/cloudwork-pro-client-dev",
       "description": "Work with your company's Cloudwork|PRO account from Claude: work orders, sites, projects, templates, colleagues, reports, dashboards and billing, through the Cloudwork|PRO MCP connector."
+    },
+    {
+      "name": "cloudwork-pro-client-staging",
+      "source": "./plugins/cloudwork-pro-client-staging",
+      "description": "Work with your company's Cloudwork|PRO account from Claude: work orders, sites, projects, templates, colleagues, reports, dashboards and billing, through the Cloudwork|PRO MCP connector."
     }
   ]
 }
