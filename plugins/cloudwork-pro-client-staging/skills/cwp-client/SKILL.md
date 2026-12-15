@@ -56,6 +56,12 @@ Do this even when the user already asked for the action and even when the cost i
 and confirm in the same turn. A token works once. "This changed after the preview" means preview
 again and show the new numbers.
 
+**Previews off.** An Account Owner or Client Admin can turn previews off for the company. When
+`get_my_context` shows `client_controls.require_previews: false`, skip the `preview_*` step and call
+the action without a `confirmation_token`. Still say what it does and what it costs before you call it.
+Turning previews off or on is itself two steps (`preview_set_confirmation_previews`, then
+`set_confirmation_previews`), even while they are off.
+
 Every tool that changes something takes an optional `idempotency_key`. Use a new one (a UUID) for
 each action and the same one when you retry that action after a timeout.
 
